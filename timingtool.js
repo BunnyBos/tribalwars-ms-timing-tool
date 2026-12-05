@@ -1,0 +1,1 @@
+javascript:$.getScript('https://cdn.jsdelivr.net/gh/gdbvfcbmh6-tech/tribalwars-ms-timing-tool@main/timingtool.js');
